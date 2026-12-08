@@ -164,7 +164,9 @@
           "por_que_crivia": "A CRIVIA relaciona as restrições de implantação à decisão que você precisa tomar e entrega condições de escolha utilizáveis pela gestão e pelo projetista. Compare a qualidade da análise pelas fontes, pela equivalência das alternativas e pelas perguntas que ela resolve."
         },
         "frase_acao": "Conte sobre o terreno, as alternativas e a decisão necessária."
-      }
+      },
+      "slug": "viabilidade-e-implantacao-do-terreno",
+      "imagem_alt": "Imagem ilustrativa: vista aérea de um terreno com malha de terraplenagem sobreposta, áreas de corte e aterro em vermelho e verde e painel de análise ao lado."
     },
     {
       "numero": "02",
@@ -254,7 +256,9 @@
           "por_que_crivia": "A CRIVIA transforma mapas e documentos em um quadro de questões para a sua decisão, identificando a consequência de cada alerta e o próximo encaminhamento. A preferência deve ser verificada pela qualidade das fontes e pela utilidade das diligências propostas."
         },
         "frase_acao": "Informe a localização, o uso pretendido e a dúvida sobre o terreno."
-      }
+      },
+      "slug": "diagnostico-ambiental-e-cartografico",
+      "imagem_alt": "Imagem ilustrativa: foto aérea de área rural com faixas de preservação ao longo de um curso d’água e áreas de restrição marcadas em verde e vermelho."
     },
     {
       "numero": "03",
@@ -397,7 +401,9 @@
           "por_que_crivia": "A CRIVIA conecta a ocorrência do modelo à consequência prática e ao responsável pela resposta. Compare o serviço pela qualidade das ocorrências validadas e pelo tratamento das respostas, além da quantidade de conflitos detectados."
         },
         "frase_acao": "Descreva a interface, as disciplinas e o marco de compra ou execução."
-      }
+      },
+      "slug": "conferencia-do-modelo-3d-da-obra",
+      "imagem_alt": "Imagem ilustrativa: modelo 3D de tubulações e eletrodutos atravessando uma viga de concreto, com uma interferência destacada em vermelho."
     },
     {
       "numero": "04",
@@ -453,7 +459,9 @@
           "por_que_crivia": "A CRIVIA assume a conferência ou preparação do ciclo definido e relaciona cada diferença ao contrato e à evidência disponível. Compare a qualidade da memória e a clareza dos encaminhamentos que sustentam a recomendação."
         },
         "frase_acao": "Apresente o período da medição, os itens questionados e o próximo corte."
-      }
+      },
+      "slug": "fiscalizacao-360",
+      "imagem_alt": "Imagem ilustrativa: pavimento de obra em concreto aparente ao lado do modelo 3D do mesmo espaço, com paredes marcadas em verde e em vermelho."
     },
     {
       "numero": "05",
@@ -557,7 +565,9 @@
           "por_que_crivia": "A CRIVIA organiza a análise ao redor da negociação concreta e entrega uma base que pode ser discutida item a item. A escolha deve considerar a coerência entre fonte, diferença, impacto e encaminhamento, no escopo acordado."
         },
         "frase_acao": "Conte se precisa comparar propostas ou examinar um evento do contrato e qual é o prazo."
-      }
+      },
+      "slug": "equalizacao-de-propostas-e-pleitos",
+      "imagem_alt": "Imagem ilustrativa: rede de documentos, equipes e dados de chuva ligados entre si, com gráfico de produtividade e de índices pluviométricos."
     },
     {
       "numero": "06",
@@ -647,7 +657,9 @@
           "por_que_crivia": "A CRIVIA organiza o registro para que ele seja utilizável pela gestão e pelos especialistas, relacionando constatação, limitação e encaminhamento. Compare o serviço pela adequação do método e pela qualidade da cobertura e das conclusões."
         },
         "frase_acao": "Descreva a ocorrência, o local e a finalidade da inspeção."
-      }
+      },
+      "slug": "inspecao-estrutural",
+      "imagem_alt": "Imagem ilustrativa: fachada de edifício com fissuras e manchas, ao lado da imagem térmica do mesmo trecho com áreas de anomalia."
     },
     {
       "numero": "07",
@@ -749,7 +761,9 @@
           "por_que_crivia": "A CRIVIA relaciona saldo físico, compromissos financeiros e hipóteses de conclusão em uma síntese para decidir. Compare a proposta pela rastreabilidade dos pacotes e pela explicação das diferenças, e não apenas pelo valor final estimado."
         },
         "frase_acao": "Conte o estágio da obra, a dúvida sobre o saldo e a próxima decisão de aporte."
-      }
+      },
+      "slug": "custo-para-concluir-a-obra",
+      "imagem_alt": "Imagem ilustrativa: edifício em construção sobreposto por painéis de avanço físico, curva de desembolso planejado e realizado e indicador de percentual executado."
     },
     {
       "numero": "08",
@@ -855,7 +869,9 @@
           "por_que_crivia": "A CRIVIA concentra a triagem nas questões que podem mudar a negociação e entrega um caminho de diligência utilizável. Compare a qualidade dos alertas, suas fontes e sua relação com a decisão de compra."
         },
         "frase_acao": "Informe o ativo, o uso pretendido e o marco da negociação."
-      }
+      },
+      "slug": "triagem-tecnica-para-compra-de-ativos",
+      "imagem_alt": "Imagem ilustrativa: vista aérea de um galpão industrial com legendas de cobertura, subestação elétrica e piso, e tabela de projeção de investimentos."
     },
     {
       "numero": "09",
@@ -911,7 +927,9 @@
           "por_que_crivia": "A CRIVIA trata a divergência até uma explicação verificável ou uma pendência identificada, no período contratado. Compare o serviço pela consistência do balanço e pelo tratamento das exceções, além do processamento das notas."
         },
         "frase_acao": "Descreva os materiais, o período e a diferença que precisa esclarecer."
-      }
+      },
+      "slug": "conferencia-de-notas-fiscais-e-medicao",
+      "imagem_alt": "Imagem ilustrativa: estrutura de edifício com notas fiscais eletrônicas em XML fluindo para um ponto de diferença de quantidades destacado em vermelho."
     },
     {
       "numero": "10",
@@ -997,7 +1015,9 @@
           "por_que_crivia": "A CRIVIA concentra a análise na questão que precisa ser resolvida dentro do prazo de decisão e entrega um encaminhamento revisável. Compare a precisão e a relevância dos pontos levantados para a proposta."
         },
         "frase_acao": "Informe o edital, a dúvida técnica e o prazo para decidir ou pedir esclarecimento."
-      }
+      },
+      "slug": "analise-tecnica-de-licitacoes",
+      "imagem_alt": "Imagem ilustrativa: planilha comparativa de quantidades sobre uma planta de projeto, com um documento de parecer técnico ao lado."
     },
     {
       "numero": "11",
@@ -1140,7 +1160,9 @@
           "por_que_crivia": "A CRIVIA relaciona a série de registros a uma pergunta de gestão e a critérios de encaminhamento. Compare a repetibilidade do método, a revisão técnica e a utilidade do histórico para a decisão."
         },
         "frase_acao": "Descreva o que precisa acompanhar e qual decisão depende desse histórico."
-      }
+      },
+      "slug": "gemeo-digital-leve",
+      "imagem_alt": "Imagem ilustrativa: profissional em obra segurando um tablet que mostra o modelo 3D de um galpão industrial."
     },
     {
       "numero": "12",
@@ -1228,7 +1250,9 @@
           "por_que_crivia": "A CRIVIA conecta a comparação técnica à decisão de compra ou à exigência do cliente e entrega uma memória examinável. Compare equivalência funcional, fontes e transparência das hipóteses antes de comparar o número final."
         },
         "frase_acao": "Conte quais alternativas precisa comparar e qual exigência precisa atender."
-      }
+      },
+      "slug": "carbono-incorporado-e-custo",
+      "imagem_alt": "Imagem ilustrativa: modelo 3D colorido da estrutura de um edifício, com painel que compara emissões de carbono entre dois cenários."
     },
     {
       "numero": "13",
@@ -1410,7 +1434,9 @@
           "por_que_crivia": "A CRIVIA organiza a comprovação ao redor do sistema e da configuração que você precisa decidir ou entregar, incluindo diligências e revisão no alcance contratado. Compare a correspondência entre requisito, evidência e conclusão e a clareza sobre quem precisa resolver cada lacuna."
         },
         "frase_acao": "Apresente o sistema, a exigência e o marco de compra ou entrega."
-      }
+      },
+      "slug": "desempenho-e-requisitos",
+      "imagem_alt": "Imagem ilustrativa: painel de checklist de requisitos de uma fachada, com ensaios, evidências e situação de cada item, sobre detalhe de caixilho."
     },
     {
       "numero": "14",
@@ -1629,7 +1655,9 @@
           "por_que_crivia": "A CRIVIA assume a organização e o fechamento do recorte contratado: relaciona exigência, arquivo, versão e responsável, conduz as diligências incluídas e verifica o uso do pacote. Compare o serviço pela entrega efetivamente preparada e pela qualidade da conferência, da tratativa de pendências e do teste de localização."
         },
         "frase_acao": "Conte o que precisa entregar, quem vai receber e qual é o prazo."
-      }
+      },
+      "slug": "organizacao-da-entrega-documental",
+      "imagem_alt": "Imagem ilustrativa: painel de pacote de documentação de obra, com índice de pastas, matriz de completude e lista de versões dos arquivos."
     },
     {
       "numero": "15",
@@ -1735,7 +1763,9 @@
           "por_que_crivia": "A CRIVIA relaciona o plano ao ativo, aos registros e ao uso pela equipe, com encaminhamentos documentados. Compare a aplicabilidade do plano, a recuperação do histórico e a clareza das responsabilidades."
         },
         "frase_acao": "Apresente o ativo, os registros existentes e a necessidade de operação."
-      }
+      },
+      "slug": "manutencao-e-registros-de-garantias",
+      "imagem_alt": "Imagem ilustrativa: painel de plano de manutenção com cronograma, responsáveis e registros de inspeção, sobre equipamentos prediais como chiller e bombas."
     },
     {
       "numero": "16",
@@ -1901,7 +1931,9 @@
           "por_que_crivia": "A CRIVIA conecta documentação, interfaces e marcos do contrato em um conjunto utilizável para conduzir o trabalho. Compare a aderência ao objeto, o tratamento das mudanças e a clareza das responsabilidades e encaminhamentos."
         },
         "frase_acao": "Descreva a obra ou reforma, os sistemas envolvidos e o próximo marco."
-      }
+      },
+      "slug": "documentacao-e-interfaces-de-obras-e-reformas",
+      "imagem_alt": "Imagem ilustrativa: interior de uma reforma em andamento com painel das interfaces entre sistemas existentes e novos, requisitos e situação de compatibilidade."
     },
     {
       "numero": "17",
@@ -2021,7 +2053,9 @@
           "por_que_crivia": "A CRIVIA transforma avaliações em uma carteira de decisões por unidade e sistema, com critérios comuns e exceções explícitas. Compare a consistência da priorização e a rastreabilidade dos encaminhamentos, começando pelo piloto."
         },
         "frase_acao": "Informe as unidades, os sistemas e a decisão de prioridade necessária."
-      }
+      },
+      "slug": "adequacoes-de-redes-e-ativos",
+      "imagem_alt": "Imagem ilustrativa: painel de priorização de adequações em unidades de um conjunto de edificações, com evidências de acessibilidade e sinalização."
     },
     {
       "numero": "18",
@@ -2123,7 +2157,8 @@
           "por_que_crivia": "A CRIVIA liga as diferenças materiais a fontes e perguntas utilizáveis antes da assinatura, com revisão técnica do recorte. Avalie as referências previstas, a cobertura e a qualidade das perguntas que apoiam sua contratação."
         },
         "frase_acao": "Conte qual proposta você recebeu e quando precisa decidir."
-      }
+      },
+      "slug": "raio-x-de-propostas-e-orcamentos"
     },
     {
       "numero": "19",
@@ -2213,7 +2248,8 @@
           "por_que_crivia": "A CRIVIA conecta a investigação das interfaces à decisão que precisa ser tomada e entrega explicações examináveis e alternativas condicionadas à realidade. Compare a trilha entre achado, evidência, hipótese testada e encaminhamento."
         },
         "frase_acao": "Descreva o que está impedindo o resultado e o que precisa ser esclarecido."
-      }
+      },
+      "slug": "diagnostico-sentinela"
     },
     {
       "numero": "20",
@@ -2285,7 +2321,8 @@
           "por_que_crivia": "A CRIVIA relaciona programação, suprimentos e medição em uma devolutiva utilizável por quem decide, no ciclo contratado. Compare a coerência entre os instrumentos e o acompanhamento dos encaminhamentos; a experiência do fundador deve ser identificada como tal."
         },
         "frase_acao": "Apresente a rotina atual, as frentes e o próximo ciclo da obra."
-      }
+      },
+      "slug": "planejamento-e-medicao"
     },
     {
       "numero": "21",
@@ -2375,7 +2412,9 @@
           "por_que_crivia": "A CRIVIA relaciona engenharia e comunicação da solução em um conteúdo revisado para a finalidade definida. Compare fidelidade às fontes, clareza para o público e controle das revisões, além do acabamento visual."
         },
         "frase_acao": "Apresente o conteúdo técnico, o destinatário e o objetivo da comunicação."
-      }
+      },
+      "slug": "visualizacao-e-comunicacao-tecnica",
+      "imagem_alt": "Imagem ilustrativa: painel de apresentação executiva com planta, planilha, validação técnica e sequência de slides sobre a ampliação de um galpão."
     }
   ]
 }

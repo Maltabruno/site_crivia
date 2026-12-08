@@ -25,6 +25,10 @@ SAIDA = SITE / "experiencias"
 INDEX = SITE / "index.html"
 DOMINIO = "https://www.criviaengenharia.com.br"
 INICIO, FIM = "<!-- EXPERIENCIAS:INICIO -->", "<!-- EXPERIENCIAS:FIM -->"
+ALT_IMAGENS = {
+    "integracao.jpg": "Ilustração isométrica de uma planta industrial com galpões, subestação elétrica, tanques e tubulações",
+    "planejamento.jpg": "Dois profissionais diante de um cronograma exibido em tela e de plantas sobre a mesa, com uma obra ao fundo",
+}
 ID_VALIDO = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -100,7 +104,7 @@ def pagina(x, outras, v):
         caminho = f'../assets/experiencias/{x["imagem"]}'
         if not (SITE / "assets" / "experiencias" / x["imagem"]).exists():
             sys.exit(f'ERRO: imagem "{x["imagem"]}" não encontrada em site_crivia_padrao/assets/experiencias/.')
-        marca = f'<div class="expp-marca" aria-hidden="true"><img src="{caminho}" alt="" fetchpriority="high"></div>'
+        marca = f'<div class="expp-marca" aria-hidden="true"><img src="{caminho}" alt="{e(ALT_IMAGENS.get(x["imagem"], ""))}" fetchpriority="high"></div>'
         marca_painel = f'<div class="expp-marca expp-marca--painel" aria-hidden="true"><img src="{caminho}" alt="" loading="lazy"></div>'
         legenda = "Composição gráfica e imagem de fundo ilustrativas"
     return f"""<!doctype html>

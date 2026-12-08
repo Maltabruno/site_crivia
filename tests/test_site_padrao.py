@@ -273,7 +273,9 @@ class Catalogo21(unittest.TestCase):
                       "codigo", "papel_no_servico", "aplicacao", "condicao", "entrega_vinculada", "partes_para_selecao", "partes_detalhadas", "assunto",
                       # revisão editorial (23/11/2026): as quatro respostas e o aprofundamento de cada oferta
                       "apresentacao", "chamada", "quando", "resumo", "entrega", "como", "empresa", "profissional", "por_que_crivia",
-                      "detalhe", "destinatario", "frase_acao"}
+                      "detalhe", "destinatario", "frase_acao",
+                      # SEO (páginas por serviço e texto alternativo das imagens)
+                      "slug", "imagem_alt"}
         self.assertEqual(set(chaves(self.dados)) - permitidas, set())
         texto = json.dumps(self.dados, ensure_ascii=False)
         self.assertNotIn("R$", texto)

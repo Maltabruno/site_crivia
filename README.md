@@ -41,9 +41,20 @@ A ordem segue o estudo de Brecha de Mercado e Governante: início (`#inicio`), C
 | `arquivo/` | Versões antigas guardadas (`index_antigo.html`, backup do `Site_crivia.py`). |
 | `docs/` | Fluxo de trabalho (`docs/fluxo-de-trabalho.md`). Os demais documentos tratam do formulário "Apresentar meu cenário" do site anterior e não valem para o site padrão. |
 | `experiencias/experiencias.json` e `scripts/gerar_experiencias.py` | Casos da dobra Experiência e páginas `site_crivia_padrao/experiencias/*.html`. Edite o JSON e rode `Gerar experiencias.bat`. Instruções em `experiencias/LEIA-ME.md`. |
+| `scripts/gerar_servicos.py` | Gera `site_crivia_padrao/servicos/*.html` (uma página por serviço, 21), `servicos/index.html`, `404.html` e `sitemap.xml` a partir do `catalogo-publico.json`. Não edite essas páginas à mão. |
 | `scripts/versionar_assets.py` | Atualiza o `?v=` de `styles.css` e `app.js` no `index.html`. Rode depois de editar CSS ou JS. |
 | `Publicar site.bat` | Publica: envia o `main` ao GitHub e a pasta `site_crivia_padrao` ao ramo `gh-pages`. Só funciona no ramo `main`. |
 | `tests/` | Testes automáticos. |
+
+## Ordem ao mudar o catálogo, o CSS ou o JavaScript
+
+1. Edite `catalogo-publico.json` (ou `styles.css`, `app.js`).
+2. `python -I scripts/gerar_catalogo.py` (atualiza o `app.js` e o catálogo estático do `index.html`).
+3. `python -I scripts/versionar_assets.py` (atualiza o `?v=`).
+4. `python -I scripts/gerar_servicos.py` e `python -I scripts/gerar_experiencias.py` (páginas, 404 e sitemap).
+5. Rode os testes. Os de `tests/test_seo.py` conferem título único, canonical, sitemap, noindex, páginas órfãs e alt.
+
+A lista de endereços para a Inspeção de URL está em `docs/urls-para-inspecao.md`.
 
 ## Como publicar
 

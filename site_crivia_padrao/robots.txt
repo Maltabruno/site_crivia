@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /aviso-privacidade.html
 
 Sitemap: https://www.criviaengenharia.com.br/sitemap.xml

@@ -54,7 +54,7 @@ def estatico(dados):
             o = por_numero[n]
             ap = o["apresentacao"]
             saida.append(
-                f'<article class="card"><div class="card-body"><h3>{e(o["nome"])}</h3>'
+                f'<article class="card"><div class="card-body"><h3><a href="servicos/{e(o["slug"])}.html">{e(o["nome"])}</a></h3>'
                 f'<p class="dor">{e(ap["chamada"])}</p>'
                 f'<p><b>O que você recebe:</b> {e(ap["resumo"]["entrega"])}</p>'
                 f'<p><b>Como fazemos:</b> {e(ap["resumo"]["como"])}</p>'
