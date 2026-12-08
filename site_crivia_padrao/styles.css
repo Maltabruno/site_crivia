@@ -465,7 +465,7 @@ body { --lx: 62%; --ly: 48%; }
 .xr-call span { color: #fff; font-weight: 500; font-size: 13px; max-width: 24ch; }
 .xr-call em { font-style: normal; color: var(--cyan); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
 .xr-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(2,8,18,.96) 0, rgba(2,8,18,.82) 30%, rgba(2,8,18,.2) 62%, rgba(2,8,18,.05)), linear-gradient(0deg, rgba(2,8,18,.9), transparent 34%); pointer-events: none; }
-.xr-ring { position: absolute; left: var(--lx); top: var(--ly); width: 34vw; height: 34vw; transform: translate(-50%,-50%); border: 1px solid rgba(105,231,255,.35); border-radius: 50%; pointer-events: none; box-shadow: 0 0 60px rgba(10,168,255,.18), inset 0 0 50px rgba(10,168,255,.08); }
+.xr-ring { --ring: 34vw; position: absolute; left: 0; top: 0; width: var(--ring); height: var(--ring); transform: translate(calc(var(--lx) - var(--ring) / 2), calc(var(--ly) - var(--ring) / 2)); will-change: transform; border: 1px solid rgba(105,231,255,.35); border-radius: 50%; pointer-events: none; box-shadow: 0 0 60px rgba(10,168,255,.18), inset 0 0 50px rgba(10,168,255,.08); }
 .xr-ring::before, .xr-ring::after { content: ""; position: absolute; background: var(--cyan); opacity: .7; }
 .xr-ring::before { left: 50%; top: -14px; width: 1px; height: 28px; box-shadow: 0 calc(34vw - 14px) var(--cyan); }
 .xr-ring::after { top: 50%; left: -14px; height: 1px; width: 28px; box-shadow: calc(34vw - 14px) 0 var(--cyan); }
@@ -478,7 +478,7 @@ body { --lx: 62%; --ly: 48%; }
 @media (max-width: 900px) {
   .xr-copy { width: 100%; margin-left: 0; }
   .xr-hint { display: none; }
-  .xr-ring { width: 60vw; height: 60vw; }
+  .xr-ring { --ring: 60vw; }
 }
 @media (hover: none) { .xr-ring { opacity: .8; } }
 
